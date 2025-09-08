@@ -1,0 +1,48 @@
+/* Basic typography and layout */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #333;
+}
+
+#ageInput {
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#checkAge {
+  padding: 8px 12px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#checkAge:hover {
+  background-color: #005fa3;
+}
+
+/* Result display */
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.adult {
+  color: green;
+}
+
+.minor {
+  color: orange;
+}
+
+.invalid {
+  color: red;
+}
